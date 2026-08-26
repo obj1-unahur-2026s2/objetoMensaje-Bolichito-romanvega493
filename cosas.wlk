@@ -24,7 +24,7 @@ object pardo{
 
 object naranja{
     method esDeColorFuerte(){
-        return false
+        return true
     }
 }
 
@@ -122,6 +122,11 @@ object munieco{
 object placa{
     var color = naranja
     var peso = 900
+
+    method color(){
+        return color
+    }
+
     method cambiarColor(unColor){
         color = unColor
     }
@@ -136,5 +141,59 @@ object placa{
 
     method cambiarPeso(unPeso){
         peso = unPeso
+    }
+}
+
+object arito{
+    method color(){
+        return celeste
+    }
+
+    method material(){
+        return cobre
+    }
+
+    method peso(){
+        return 180
+    }
+}
+
+object banquito{
+    var color = naranja
+
+    method cambiarColor(unColor){
+        color = unColor
+    }
+
+    method color(){
+        return color
+    }
+
+    method material(){
+        return madera
+    }
+
+    method peso(){
+        return 1700
+    }
+}
+
+object cajita{
+    var objetoDentro = munieco
+
+    method guardarAdentro(unObjeto){
+        objetoDentro = unObjeto
+    }
+
+    method color(){
+        return rojo
+    }
+
+    method material(){
+        return cobre
+    }
+
+    method peso(){
+        return 400 + objetoDentro.peso()
     }
 }
